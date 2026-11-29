@@ -19,6 +19,8 @@ Put every prospective bidder into the same six rows—record `"excluded"` or `"o
 
 ## 2. Clean Total-Cost Comparison Check
 
+[Download the offline two-quote workbook (.xlsx)](https://raw.githubusercontent.com/Beizhoumetal/custom-metal-parts-rfq-templates/main/cnc-quote-comparison.xlsx) to compare two offers for the same quantity, currency and scope. Enter separately billed charges for the whole lot. Leave an unknown charge blank, or enter 0 when it is included. Both totals and the difference stay blank until the comparison is complete.
+
 Separate one-time preparation charges from recurring per-part economics:
 
 ```text
