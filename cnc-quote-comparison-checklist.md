@@ -19,7 +19,9 @@ Put every prospective bidder into the same six rows—record `"excluded"` or `"o
 
 ## 2. Clean Total-Cost Comparison Check
 
-[Download the offline two-quote workbook (.xlsx)](https://raw.githubusercontent.com/Beizhoumetal/custom-metal-parts-rfq-templates/main/cnc-quote-comparison.xlsx) to compare two offers for the same quantity, currency and scope. Enter separately billed charges for the whole lot. Leave an unknown charge blank, or enter 0 when it is included. Both totals and the difference stay blank until the comparison is complete.
+[Download the offline two-quote workbook (.xlsx)](https://raw.githubusercontent.com/Beizhoumetal/custom-metal-parts-rfq-templates/main/cnc-quote-comparison.xlsx) and enter the quoted quantity and three-letter currency code for each offer. If the quantity tiers or currencies differ, ask for quotes on the same basis before comparing the totals. Confirm that the revision, finish, inspection and delivery terms also match.
+
+Enter extra charges as amounts for the whole order. For a minimum invoice charge, confirm what counts toward the minimum and enter only the shortfall in **Other agreed order costs**. Use 0 for an included charge and leave an unknown amount blank. If a charge is quoted as a percentage, confirm the amount in the quote currency before entering it.
 
 Separate one-time preparation charges from recurring per-part economics:
 
