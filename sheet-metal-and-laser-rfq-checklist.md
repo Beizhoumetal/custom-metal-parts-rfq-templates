@@ -39,13 +39,16 @@ File basis, if known: [REVISION AND UNITS]. For the flat profile or finished par
 Material & Thickness: [ALLOY / GRADE / CONDITION] — [NOMINAL THICKNESS]
 Quantities: Prototype/Sample [QTY] | Initial Lot [QTY] | Annual Estimate [QTY]
 Operations Included: [Laser cut only / Bending (bends) / Tapping / Hardware insertion / Welding / Grinding]
-Surface Finish & Masking: [As-cut / Powder coat / Plating / Brushed / Critical cosmetic faces & masked areas]
+Surface finish: [As-cut / Powder coat / Plating / Brushed / Other]. Appearance-critical face, if any: [___].
+For coated parts, fill in what applies: appearance reference [___] | specified masking boundary [___] | required check after coating [___].
 Inspection Scope: [First-sample dimensional report on key datums / Material record / Edge-break check]
 Destination & Target Window: [COUNTRY / PORT OR INCOTERMS / TARGET DISPATCH WINDOW]
 
 Please itemize one-time programming/tooling setup charges separately from recurring piece prices, and list all excluded secondary steps or minimum coating lot charges before quoting.
 Non-confidential summary only; confirm confidential file-transfer arrangements prior to drawing release.
 ```
+
+Example for a fictional coated cover: “Match the outside face to sample A. Mask the mating strip to the boundary on the drawing. Does the quoted price include checking the thread after coating?”
 
 ---
 
