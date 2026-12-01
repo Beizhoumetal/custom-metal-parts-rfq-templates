@@ -42,7 +42,8 @@ Operations Included: [Laser cut only / Bending (bends) / Tapping / Hardware inse
 Surface finish: [As-cut / Powder coat / Plating / Brushed / Other]. Appearance-critical face, if any: [___].
 For coated parts, fill in what applies: appearance reference [___] | specified masking boundary [___] | required check after coating [___].
 Inspection Scope: [First-sample dimensional report on key datums / Material record / Edge-break check]
-Destination & Target Window: [COUNTRY / PORT OR INCOTERMS / TARGET DISPATCH WINDOW]
+Destination, if known: [CITY / COUNTRY]. Target window: [DATE OR WEEK] for [DISPATCH / ARRIVAL AT DESTINATION].
+Freight basis, if using Incoterms®: [RULE] [NAMED PLACE OR PORT], [EDITION]. Please state which transport costs your price includes.
 
 Please itemize one-time programming/tooling setup charges separately from recurring piece prices, and list all excluded secondary steps or minimum coating lot charges before quoting.
 Non-confidential summary only; confirm confidential file-transfer arrangements prior to drawing release.
