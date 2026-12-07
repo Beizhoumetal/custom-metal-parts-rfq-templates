@@ -61,7 +61,21 @@ Destination & target window: [COUNTRY / DATES]
 Please separate one-time setup or tooling charges from unit prices, state bending/hardware assumptions, and list any excluded secondary processes.
 ```
 
-### 3. Metal Stamping (Tooling & First Article Alignment)
+### 3. Standalone Laser Cutting (Flat Blanks)
+
+```text
+Process: Standalone laser cutting
+Part summary: [NON-CONFIDENTIAL DESCRIPTION OF THE FLAT BLANK]
+Material & thickness: [GRADE / CONDITION / NOMINAL THICKNESS, IF KNOWN]
+Flat profile basis: [REVISION AND UNITS, IF SHAREABLE]
+Quantity & cut edges: [SAMPLE / REPEAT LOT; IMPORTANT EDGES AND EXPECTED CONDITION]
+Destination & target window: [COUNTRY / DISPATCH OR ARRIVAL WINDOW]
+
+Please confirm whether deburring, marking or protective film is included. If bending, hardware installation or another downstream operation is requested, list its scope and price separately.
+Start with the non-confidential outline. Agree confidentiality, file recipients and a transfer method before sending a controlled profile or drawing.
+```
+
+### 4. Metal Stamping (Tooling & First Article Alignment)
 
 ```text
 Process: Metal stamping
