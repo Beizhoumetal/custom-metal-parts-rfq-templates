@@ -12,8 +12,8 @@ Use this non-confidential checklist before issuing an RFQ so every bidder separa
 | :--- | :--- | :--- | :--- |
 | **Governing Drawing & Files** | State exact DXF/DWG flat profile revision, units (mm/inch), and whether kerf compensation is supplier-handled | Agree which file defines the finished geometry if the drawing, model and flat pattern differ. Identify who supplies the bend table and which folded datums matter. | [Laser-Cut Part RFQ Checklist](https://beizhoumetal.com/guides/laser-cutting-rfq-checklist/) |
 | **Sheet Grade, Condition & Grain** | Confirm alloy/grade, nominal thickness, protective film if cosmetic, and rolling-grain restriction if nested | State exact temper, bend-direction grain orientation, and mill certificate expectations where required | [Sheet Metal Fabrication Quote Checklist](https://beizhoumetal.com/guides/sheet-metal-quotation/) |
-| **Cut-Edge & Deburring Scope** | Clarify oxide removal, dross limits, pierced-hole edge condition, and tumbled vs. manual deburring | Define sharp-edge breaking on folded enclosures and internal cutouts prior to powder coat or plating | [Sheet Metal Bracket Design Guide](https://beizhoumetal.com/guides/sheet-metal-bracket-design/) |
-| **Bending, Hardware & Welding** | Confirm explicitly that bending, countersinking, tapping, and PEM insertion are **excluded** | Itemize bend count, inner bend radius, PEM/rivet nut specs, weld bead dress-up, and fixture needs | [CNC Machining vs. Sheet Metal Fabrication](https://beizhoumetal.com/guides/cnc-vs-sheet-metal/) |
+| **Cut-Edge & Deburring Scope** | Clarify oxide removal, dross limits, pierced-hole edge condition, and tumbled vs. manual deburring; flag any self-clinching fastener mounting holes that must stay as specified rather than under a general deburring note | Define sharp-edge breaking on folded enclosures and internal cutouts prior to powder coat or plating | [Sheet Metal Bracket Design Guide](https://beizhoumetal.com/guides/sheet-metal-bracket-design/) |
+| **Bending, Hardware & Welding** | Confirm explicitly that bending, countersinking, tapping, and PEM insertion are **excluded**; if another shop installs self-clinching hardware, have that shop confirm fastener and mounting-hole specs before cutting | Itemize bend count, inner bend radius, PEM/rivet nut specs, weld bead dress-up, and fixture needs | [CNC Machining vs. Sheet Metal Fabrication](https://beizhoumetal.com/guides/cnc-vs-sheet-metal/) |
 | **Surface Finish & Masking** | Quote raw laser blank vs. primer/passivation separately | Specify powder coat, anodizing, zinc plating, masking zones, threaded ground studs, and color match basis | [Sheet Metal Fabrication Overview](https://beizhoumetal.com/services/sheet-metal-fabrication/) |
 | **Inspection & Transit Protection** | Confirm sample flat-profile check vs. material identity documentation | Agree first-article formed-datum checks, weld visual scope, scratch-free interleaving, and pallet packing | [Quality Control & Inspection Coordination](https://beizhoumetal.com/quality-control/) |
 
@@ -39,6 +39,8 @@ File basis, if known: [REVISION AND UNITS]. For the flat profile or finished par
 Material & Thickness: [ALLOY / GRADE / CONDITION] — [NOMINAL THICKNESS]
 Quantities: Prototype/Sample [QTY] | Initial Lot [QTY] | Annual Estimate [QTY]
 Operations Included: [Laser cut only / Bending (bends) / Tapping / Hardware insertion / Welding / Grinding]
+Cut edges & hole exceptions, if any: [DEBURRING SCOPE / SELF-CLINCHING OR CRITICAL HOLE EXCEPTIONS]
+Downstream owner, if split: [WHO BENDS / INSTALLS HARDWARE / CHECKS FIT, IF HANDED OFF]
 Surface finish: [As-cut / Powder coat / Plating / Brushed / Other]. Appearance-critical face, if any: [___].
 For coated parts, fill in what applies: appearance reference [___] | specified masking boundary [___] | required check after coating [___].
 Inspection Scope: [First-sample dimensional report on key datums / Material record / Edge-break check]
