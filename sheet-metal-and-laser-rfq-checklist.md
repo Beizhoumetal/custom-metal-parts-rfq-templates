@@ -26,6 +26,24 @@ Keep one-time programming, laser nesting setup, press-brake tooling checks, and 
 - Standalone laser cutting service overview: [https://beizhoumetal.com/services/laser-cutting/](https://beizhoumetal.com/services/laser-cutting/)
 - Sheet metal fabrication service overview: [https://beizhoumetal.com/services/sheet-metal-fabrication/](https://beizhoumetal.com/services/sheet-metal-fabrication/)
 
+### What should arrive with each enclosure?
+
+If the quote says “hardware included,” will you have to hang the door yourself? Pick the delivery condition you need and ask each bidder to price it on the same basis.
+
+| Delivery condition | What to specify in the RFQ | What to check on receipt |
+| --- | --- | --- |
+| Shell only | List the holes and cutouts you need for your own hardware. | Check the mounting pattern against the agreed drawing revision. |
+| Loose hardware kit | List the parts per enclosure. Ask for one labeled bag per unit or a single kit for the lot. | Count the parts against the packing list before the kits reach assembly. |
+| Hardware fitted | Name who supplies each item and who fits it. Agree who checks the finished door after coating. | Check that the door closes and latches as agreed. Count any loose spares separately. |
+
+**Example order**
+
+For 12 enclosures with two hinges and one latch each, the order needs 24 hinges and 12 latches. If all 12 doors arrive fully fitted, those parts are already on the doors. A spare set would be an extra line on the order.
+
+**Sample inquiry**
+
+“Could you quote 12 coated enclosures for delivery to Canada? We’ll supply the latches. Please quote the hinges separately. What would you charge to fit the hinges and latches, then check that each door closes after coating? How would you protect the fitted hardware in transit?”
+
 ---
 
 ## 3. Copy-Ready Non-Confidential Sheet Metal / Laser RFQ Brief
